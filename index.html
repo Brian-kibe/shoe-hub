@@ -1,0 +1,596 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shoe Hub | Home</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ==========================================
+     WELCOME POPUP
+========================================== -->
+
+<div id="welcomePopup" class="popup">
+
+    <div class="popup-content">
+
+        <h2>👟 Welcome to Shoe Hub</h2>
+
+        <p>
+            Your destination for modern footwear and style.
+        </p>
+
+        <button onclick="closePopup()">
+            Enter Store
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- ==========================================
+     HEADER
+========================================== -->
+
+<header class="site-header">
+
+    <div class="brand-row">
+
+        <div>
+
+            <h1>Shoe Hub</h1>
+
+            <p>
+                Your destination for modern footwear and style.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- NAVIGATION -->
+
+    <nav class="main-nav">
+
+        <ul>
+
+            <li>
+                <a href="index.html" class="active-link">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="about.html">
+                    About
+                </a>
+            </li>
+
+            <li>
+                <a href="products.html">
+                    Products
+                </a>
+            </li>
+
+            <li>
+                <a href="contact.html">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+
+<!-- ==========================================
+     MAIN
+========================================== -->
+
+<main>
+
+
+<!-- ==========================================
+     HERO
+========================================== -->
+
+<section class="hero">
+
+    <div class="hero-copy">
+
+        <p class="eyebrow">
+            Week 1 Concepts
+        </p>
+
+        <h2>
+            Welcome to Shoe Hub
+        </h2>
+
+        <p>
+            Discover premium shoes, bold styling, and seamless
+            browsing across every page. Explore our shop, learn
+            about our brand, and enjoy rich multimedia content.
+        </p>
+
+        <a href="products.html" class="button">
+            Browse Collection
+        </a>
+
+    </div>
+
+
+    <img
+        src="5.png"
+        alt="Modern athletic shoe illustration"
+        class="hero-image"
+    >
+
+</section>
+
+
+
+<!-- ==========================================
+     GALLERY
+========================================== -->
+
+<section class="gallery">
+
+    <h2>
+        Featured Shoes
+    </h2>
+
+
+    <div class="gallery-grid">
+
+        <img
+            src="image 10.png"
+            alt="Running Shoe"
+        >
+
+        <img
+            src="image 11.png"
+            alt="Casual Sneaker"
+        >
+
+        <img
+            src="image 12.png"
+            alt="Sneaker"
+        >
+
+        <img
+            src="image 13.png"
+            alt="Sports Shoe"
+        >
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     YOUTUBE VIDEO
+========================================== -->
+
+<section class="video-section">
+
+    <h2>
+        Shoe Hub Video
+    </h2>
+
+    <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/uKN9h4OJFHM"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+
+</section>
+
+
+
+<!-- ==========================================
+     AUDIO
+========================================== -->
+
+<section class="audio-section">
+
+    <h2>
+        Listen to Our Brand Story
+    </h2>
+
+    <audio controls>
+
+        <source
+            src="2.mp3"
+            type="audio/mpeg"
+        >
+
+        Your browser does not support the audio element.
+
+    </audio>
+
+</section>
+
+
+
+<!-- ==========================================
+     GOOGLE MAP
+========================================== -->
+
+<section class="map-section">
+
+    <h2>
+        Visit Our Store
+    </h2>
+
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15955.115253370336!2d36.8219!3d-1.2921!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f10d0b8b5f4c1%3A0x7e7a0b4a6f1e9f9!2sNairobi%20CBD!5e0!3m2!1sen!2ske!4v1750000000000!5m2!1sen!2ske"
+        width="100%"
+        height="450"
+        style="border:0;"
+        allowfullscreen
+        loading="lazy">
+    </iframe>
+
+</section>
+
+
+
+<!-- ==========================================
+     CUSTOMER REGISTRATION FORM
+========================================== -->
+
+<section class="contact-form">
+
+    <h2>
+        Customer Registration Form
+    </h2>
+
+
+    <form id="registrationForm">
+
+
+        <!-- NAME -->
+
+        <label for="name">
+            Name:
+        </label>
+
+        <br>
+
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your name"
+            required
+        >
+
+        <br>
+        <br>
+
+
+
+        <!-- EMAIL -->
+
+        <label for="email">
+            Email:
+        </label>
+
+        <br>
+
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@gmail.com"
+            required
+        >
+
+        <br>
+        <br>
+
+
+
+        <!-- PHONE -->
+
+        <label for="phone">
+            Phone Number:
+        </label>
+
+        <br>
+
+        <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="0712345678"
+            required
+        >
+
+        <br>
+        <br>
+
+
+
+        <!-- GENDER -->
+
+        <label for="gender">
+            Gender:
+        </label>
+
+        <br>
+
+        <select
+            id="gender"
+            name="gender"
+            required
+        >
+
+            <option value="">
+                Select Gender
+            </option>
+
+            <option value="Male">
+                Male
+            </option>
+
+            <option value="Female">
+                Female
+            </option>
+
+        </select>
+
+        <br>
+        <br>
+
+
+
+        <!-- REGISTER BUTTON -->
+
+        <button type="submit">
+            Register
+        </button>
+
+
+        <!-- SUCCESS / ERROR MESSAGE -->
+
+        <p id="message"></p>
+
+
+    </form>
+
+</section>
+
+
+</main>
+
+
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer>
+
+    <p>
+        &copy; 2026 Shoe Hub.
+    </p>
+
+</footer>
+
+
+
+<!-- ==========================================
+     SUPABASE JAVASCRIPT LIBRARY
+========================================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+
+
+<script>
+
+
+// ==========================================
+// SUPABASE CONNECTION
+// ==========================================
+
+// IMPORTANT:
+// Replace this with your REAL Supabase Project URL.
+
+const SUPABASE_URL =
+    "https://hiutyjwbvzxzxgmtucce.supabase.co";
+
+
+// Use your Supabase PUBLISHABLE KEY here.
+
+const SUPABASE_KEY =
+    "sb_publishable_x2TDjF1y-JBLyYd-I9NOUw_6QICOC1x";
+
+
+// Create Supabase connection
+
+const supabaseClient =
+    window.supabase.createClient(
+        SUPABASE_URL,
+        SUPABASE_KEY
+    );
+
+
+
+// ==========================================
+// WELCOME POPUP
+// ==========================================
+
+window.onload = function () {
+
+    document
+        .getElementById("welcomePopup")
+        .style.display = "flex";
+
+};
+
+
+
+// Close popup
+
+function closePopup() {
+
+    document
+        .getElementById("welcomePopup")
+        .style.display = "none";
+
+}
+
+
+
+// ==========================================
+// REGISTRATION FORM
+// ==========================================
+
+document
+    .getElementById("registrationForm")
+    .addEventListener("submit", async function(event) {
+
+
+        // Stop normal form submission
+
+        event.preventDefault();
+
+
+
+        // Get values from form
+
+        const name =
+            document.getElementById("name").value.trim();
+
+
+        const email =
+            document.getElementById("email").value.trim();
+
+
+        const phone =
+            document.getElementById("phone").value.trim();
+
+
+        const gender =
+            document.getElementById("gender").value;
+
+
+
+        // Message area
+
+        const message =
+            document.getElementById("message");
+
+
+
+        // Show processing message
+
+        message.innerHTML =
+            "⏳ Registering...";
+
+        message.style.color = "black";
+
+
+
+        // ==========================================
+        // SEND DATA TO SUPABASE
+        // ==========================================
+
+        const { data, error } =
+
+            await supabaseClient
+
+                .from("users")
+
+                .insert([
+
+                    {
+                        name: name,
+                        email: email,
+                        phone: phone,
+                        gender: gender
+                    }
+
+                ]);
+
+
+
+        // ==========================================
+        // CHECK FOR ERROR
+        // ==========================================
+
+        if (error) {
+
+            console.error("Supabase Error:", error);
+
+
+            message.innerHTML =
+                "❌ Registration failed: " +
+                error.message;
+
+
+            message.style.color =
+                "red";
+
+
+            return;
+
+        }
+
+
+
+        // ==========================================
+        // SUCCESS
+        // ==========================================
+
+        message.innerHTML =
+            "✅ Registration successful! Welcome to Shoe Hub.";
+
+
+        message.style.color =
+            "green";
+
+
+
+        // Clear form
+
+        document
+            .getElementById("registrationForm")
+            .reset();
+
+
+    });
+
+
+</script>
+
+
+</body>
+
+</html>
